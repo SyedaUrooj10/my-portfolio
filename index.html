@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syeda Urooj Fathima — AI &amp; ML Engineer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Grain texture overlay -->
+<div class="grain"></div>
+
+<!-- ============ HEADER / NAV ============ -->
+<header>
+  <nav class="nav">
+    <a href="#home" class="logo">SUF</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="mailto:uroojfathima10@gmail.com" class="nav-cta">Hire me</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">AI / ML Engineer · Dubai, UAE</span>
+      <h1>Syeda Urooj<br><em>Fathima</em></h1>
+      <div class="badge-row">
+        <span class="badge">🎓 MSc Data Science</span>
+        <span class="badge">🛂 Student Visa</span>
+        <span class="badge">✅ Available immediately</span>
+      </div>
+      <p class="hero-sub">I turn messy data into models people can actually use — then ship them properly, with Docker and Kubernetes instead of just a notebook. Currently freelancing and looking for an entry-level ML/AI engineering role.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">See the work ↓</a>
+        <a href="mailto:uroojfathima10@gmail.com" class="btn btn-ghost">Email me</a>
+      </div>
+      <div class="stat-row">
+        <div class="stat">
+          <div class="num">0.85+</div>
+          <div class="lbl">Model AUC, cardiac risk</div>
+        </div>
+        <div class="stat">
+          <div class="num">2</div>
+          <div class="lbl">ML / DevOps internships</div>
+        </div>
+        <div class="stat">
+          <div class="num">8.1</div>
+          <div class="lbl">CGPA, B.E. AI &amp; DS</div>
+        </div>
+      </div>
+    </div>
+    <!-- Animated skills network canvas -->
+    <div class="network-wrap" id="networkWrap">
+      <canvas id="networkCanvas"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">About</span>
+      <h2>From front-end pixels to production pipelines.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>I'm an AI &amp; Machine Learning engineer finishing my MSc in Data Science in Dubai, with a B.E. in Artificial Intelligence and Data Science from India. I like the parts of the job a lot of people skip past — writing the Dockerfile, wiring up the CI/CD pipeline, and checking the model still behaves once it's containerized and out of the notebook.</p>
+        <p>Recently, that's meant building a full ML pipeline that predicts early cardiac risk with explainable outputs a clinician can actually read, and earlier, shipping a full-stack music-streaming app end to end — front-end, auth, and database included. I'm currently freelancing and open to entry-level AI/ML engineering roles in Dubai or remote.</p>
+      </div>
+      <div class="facts-card reveal">
+        <h4>Quick facts</h4>
+        <div class="fact-row"><span>Based in</span><span>Dubai, UAE</span></div>
+        <div class="fact-row"><span>Visa status</span><span>Student visa</span></div>
+        <div class="fact-row"><span>Availability</span><span>Immediate</span></div>
+        <div class="fact-row"><span>Languages</span><span>English, Hindi, Urdu, Kannada</span></div>
+        <div class="fact-row"><span>Phone</span><span>+971 50 669 0504</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section alt" id="skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Skills</span>
+      <h2>The toolkit</h2>
+      <p>What I reach for, grouped by the kind of problem it solves.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card c-lilac reveal">
+        <h4>Languages</h4>
+        <div class="pill-row">
+          <span class="pill">Python</span>
+          <span class="pill">Java</span>
+          <span class="pill">C</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">HTML / CSS</span>
+        </div>
+      </div>
+      <div class="skill-card c-mint reveal">
+        <h4>ML &amp; Data</h4>
+        <div class="pill-row">
+          <span class="pill">Scikit-learn</span>
+          <span class="pill">XGBoost</span>
+          <span class="pill">Pandas</span>
+          <span class="pill">NumPy</span>
+          <span class="pill">Matplotlib</span>
+          <span class="pill">Seaborn</span>
+        </div>
+      </div>
+      <div class="skill-card c-peach reveal">
+        <h4>MLOps &amp; DevOps</h4>
+        <div class="pill-row">
+          <span class="pill">Docker</span>
+          <span class="pill">Kubernetes</span>
+          <span class="pill">CI/CD</span>
+          <span class="pill">Git</span>
+          <span class="pill">AWS</span>
+        </div>
+      </div>
+      <div class="skill-card c-rose reveal">
+        <h4>Web Development</h4>
+        <div class="pill-row">
+          <span class="pill">React.js</span>
+          <span class="pill">Node.js</span>
+          <span class="pill">Express.js</span>
+          <span class="pill">Bootstrap</span>
+        </div>
+      </div>
+      <div class="skill-card c-sky reveal">
+        <h4>Databases</h4>
+        <div class="pill-row">
+          <span class="pill">MySQL</span>
+          <span class="pill">MongoDB</span>
+        </div>
+      </div>
+      <div class="skill-card c-butter reveal">
+        <h4>Tools</h4>
+        <div class="pill-row">
+          <span class="pill">Jupyter</span>
+          <span class="pill">VS Code</span>
+          <span class="pill">MS Office</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Experience</span>
+      <h2>Where the work happened</h2>
+    </div>
+    <div class="timeline">
+
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-date">2025 — Present · Remote</div>
+        <h3>Freelance Developer</h3>
+        <div class="role-co">Independent</div>
+        <ul>
+          <li>Take on web and ML projects end-to-end, from client brief through to a deployed product.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Sep 2024 — Jan 2025 · Remote</div>
+        <h3>AI DevOps Engineer Intern</h3>
+        <div class="role-co">Rooman Tech · India</div>
+        <ul>
+          <li>Integrated ML models into CI/CD pipelines using Docker and Kubernetes.</li>
+          <li>Automated model deployment, versioning, and real-time monitoring.</li>
+          <li>Collaborated on container orchestration and system performance optimization.</li>
+          <li>Wrote process guides to keep deployments documented and repeatable.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Oct — Nov 2023 · India</div>
+        <h3>Front-End Developer</h3>
+        <div class="role-co">PentagonSpace</div>
+        <ul>
+          <li>Built BeatBuff, a full-stack music-streaming platform on the MERN stack.</li>
+          <li>Implemented user authentication, a responsive Bootstrap UI, and MongoDB integration.</li>
+          <li>Owned the front-end build of the BeatBuff web application end to end.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section alt" id="projects">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Projects</span>
+      <h2>Things I've shipped</h2>
+    </div>
+    <div class="project-grid">
+
+      <div class="project-card reveal">
+        <div class="project-top">
+          <h3>Early Cardiac Disease Prediction</h3>
+          <span class="project-date">Sep – Nov 2025</span>
+        </div>
+        <p class="desc">An ML model that flags early cardiac risk, built so the reasoning behind a prediction is as useful to a clinician as the prediction itself.</p>
+        <ul>
+          <li>Achieved an AUC above 0.85 predicting early cardiac disease risk.</li>
+          <li>Compared ensemble and classical models — Random Forest, XGBoost — and tuned with cross-validation.</li>
+          <li>Applied SHAP to surface the key risk factors behind each prediction.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">XGBoost</span>
+          <span class="tag">Random Forest</span>
+          <span class="tag">SHAP</span>
+        </div>
+        <a class="proj-link" href="https://github.com/mitaliptl-005/Group-5-ML-Approaches-for-Early-Cardiac-Disease-Prediction" target="_blank" rel="noopener">
+          View on GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <path d="M7 17L17 7M9 7h8v8"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-top">
+          <h3>BeatBuff</h3>
+          <span class="project-date">Oct 2023</span>
+        </div>
+        <p class="desc">A full-stack music-streaming web app built on the MERN stack, from database schema to the last pixel of the UI.</p>
+        <ul>
+          <li>Built secure user authentication and optimized MongoDB queries for playlists and media metadata.</li>
+          <li>Designed a responsive, intuitive interface with React, HTML, and CSS.</li>
+          <li>Handled the front-end build end to end as part of a small team.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">MongoDB</span>
+          <span class="tag">React.js</span>
+          <span class="tag">CSS</span>
+          <span class="tag">Bootstrap</span>
+        </div>
+        <a class="proj-link" href="https://github.com/SyedaUrooj10/BeatBuff" target="_blank" rel="noopener">
+          View on GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <path d="M7 17L17 7M9 7h8v8"/>
+          </svg>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION + CREDENTIALS ============ -->
+<section class="section" id="education">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Education</span>
+      <h2>The academic path</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <span class="tl-date">2025 — Present</span>
+        <h3>Master's in Data Science</h3>
+        <div class="school">Heriot-Watt University, Dubai · Evening classes</div>
+      </div>
+      <div class="edu-card reveal">
+        <span class="tl-date">2021 — 2025</span>
+        <h3>B.E. in Artificial Intelligence &amp; Data Science</h3>
+        <div class="school">Shridevi Institute of Engineering and Technology</div>
+        <span class="gpa">CGPA 8.1</span>
+      </div>
+    </div>
+    <div class="cred-strip">
+      <div class="cred-item reveal">
+        <span class="ic">2024</span>
+        Skill Competency Certificate in AI DevOps Engineering
+      </div>
+      <div class="cred-item reveal">
+        <span class="ic">Workshop</span>
+        Artificial Intelligence &amp; Machine Learning — CV2 Enterprises
+      </div>
+      <div class="cred-item reveal">
+        <span class="ic">Hackathon</span>
+        24-hour hackathon participant, India
+      </div>
+      <div class="cred-item reveal">
+        <span class="ic">Volunteer</span>
+        Teacher for underprivileged students — Agastya Foundation
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="contact-band reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's build something.</h2>
+      <p>Open to entry-level AI/ML engineering roles in Dubai and remote — ready to start now.</p>
+      <div class="contact-actions">
+        <a href="mailto:uroojfathima10@gmail.com" class="btn btn-primary">Email me</a>
+        <a href="tel:+971506690504" class="btn btn-ghost">Call / WhatsApp</a>
+      </div>
+      <div class="contact-meta">
+        <a href="mailto:uroojfathima10@gmail.com">uroojfathima10@gmail.com</a>
+        <a href="tel:+971506690504">+971 50 669 0504</a>
+        <a href="https://github.com/SyedaUrooj10" target="_blank" rel="noopener">github.com/SyedaUrooj10</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <p>Designed &amp; built by Syeda Urooj Fathima · 2026</p>
+</footer>
+
+<!-- Scripts -->
+<script src="script.js"></script>
+</body>
+</html>
